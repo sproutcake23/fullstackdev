@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>4.2 Registration Form</title>
+</head>
+<body>
+<h1>User Registration Form</h1>
+<form>
+<fieldset>
+<legend>Personal Information</legend>
+<label for="name">Name:</label>
+<input type="text" id="name" name="name" required aria-required="true"><br>
+
+<label for="dob">Date of Birth:</label>
+<input type="date" id="dob" name="dob" required aria-required="true"><br>
+
+Gender:
+<input type="radio" id="male" name="gender" value="male" required aria-required="true"><label for="male">Male</label>
+<input type="radio" id="female" name="gender" value="female"><label for="female">Female</label><br>
+
+<label for="country">Country:</label>
+<select id="country" name="country" required aria-required="true">
+<option value="">Select Country</option>
+<option value="india">India</option>
+<option value="usa">USA</option>
+<option value="uk">UK</option>
+</select>
+</fieldset>
+
+<fieldset>
+<legend>Account Information</legend>
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" required aria-required="true"><br>
+
+<label for="password">Password:</label>
+<input type="password" id="password" name="password" minlength="6" required aria-required="true"><br>
+
+<label for="confirm">Confirm Password:</label>
+<input type="password" id="confirm" name="confirm" minlength="6" required aria-required="true"><br>
+
+<label for="photo">Profile Photo:</label>
+<input type="file" id="photo" name="photo"><br>
+</fieldset>
+
+<fieldset>
+<legend>Skills</legend>
+<input type="checkbox" id="html" name="skill" value="html"><label for="html">HTML</label>
+<input type="checkbox" id="css" name="skill" value="css"><label for="css">CSS</label>
+<input type="checkbox" id="python" name="skill" value="python"><label for="python">Python</label>
+</fieldset>
+
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+</form>
+</body>
+</html>
